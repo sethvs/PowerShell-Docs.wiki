@@ -1,0 +1,1 @@
+Types is bold **System.Management.Automation.PathInfo**
